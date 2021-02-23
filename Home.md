@@ -17,8 +17,8 @@ Notes
     -Script assumes Kerberos Auth is enabled on-prem.
 
 General Notes:
-    -Supports EXO V2 Powershell module
-    -Details collected for Exchange certificates will be limited due to remote powershell limitations. If more Exchange cert data is needed go ahead and run the 'Get-ExchangeCertificate' cmdlet locally on the desired server.
+-Supports EXO V2 Powershell module
+-Details collected for Exchange certificates will be limited due to remote powershell limitations. If more Exchange cert data is needed go ahead and run the 'Get-ExchangeCertificate' cmdlet locally on the desired server.
 
    You can run the script on any domain-joined machine via a regular Powershell window (as admin) (not Exchange Mgmt Shell).    
    The script will first prompt you on whether you wish to collect on-premises Exchange data. Once complete (or if you answer 'no'), it will ask whether you wish to collect Exchange Online data. 
